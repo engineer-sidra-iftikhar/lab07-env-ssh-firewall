@@ -1,0 +1,3 @@
+SHELL=/bin/bash
+HOME=/home/engineer-sidra-iftikhar
+USER=engineer-sidra-iftikhar
